@@ -1,0 +1,63 @@
+=== ELIGIBILITY FOR ALL 25 ===
+ID  1 | Arjun Sharma         | NOT ELIGIBLE | age=24 score=580 income=35000 purpose=Personal | Credit score 580
+ID  2 | Priya Mehta          | NOT ELIGIBLE | age=28 score=610 income=55000 purpose=Home     | Credit score 610
+ID  3 | Rahul Gupta          | NOT ELIGIBLE | age=23 score=635 income=80000 purpose=Vehicle  | Credit score 635
+ID  4 | Sneha Patel          | NOT ELIGIBLE | age=47 score=652 income=48000 purpose=Business | Credit score 652
+ID  5 | Vikram Nair          | ELIGIBLE | age=47 score=671 income=120000 purpose=Personal | ALL PASS
+ID  6 | Ananya Reddy         | NOT ELIGIBLE | age=37 score=690 income=95000 purpose=Home     | Credit score 690
+ID  7 | Ravi Kumar           | ELIGIBLE | age=40 score=705 income=42000 purpose=Vehicle  | ALL PASS
+ID  8 | Deepika Singh        | ELIGIBLE | age=37 score=718 income=68000 purpose=Business | ALL PASS
+ID  9 | Mohit Joshi          | ELIGIBLE | age=43 score=730 income=150000 purpose=Personal | ALL PASS
+ID 10 | Kavya Iyer           | ELIGIBLE | age=57 score=742 income=75000 purpose=Home     | ALL PASS
+ID 11 | Suresh Mishra        | ELIGIBLE | age=30 score=758 income=32000 purpose=Vehicle  | ALL PASS
+ID 12 | Pooja Agarwal        | ELIGIBLE | age=58 score=770 income=200000 purpose=Business | ALL PASS
+ID 13 | Nikhil Verma         | ELIGIBLE | age=23 score=785 income=88000 purpose=Personal | ALL PASS
+ID 14 | Aisha Khan           | NOT ELIGIBLE | age=57 score=800 income=45000 purpose=Home     | Monthly income ₹45,000
+ID 15 | Rajesh Pillai        | ELIGIBLE | age=26 score=820 income=110000 purpose=Vehicle  | ALL PASS
+ID 16 | Tanya Malhotra       | NOT ELIGIBLE | age=58 score=645 income=62000 purpose=Business | Credit score 645
+ID 17 | Ashish Bose          | ELIGIBLE | age=51 score=699 income=38000 purpose=Personal | ALL PASS
+ID 18 | Meena Krishnan       | ELIGIBLE | age=58 score=710 income=175000 purpose=Home     | ALL PASS
+ID 19 | Harsh Tiwari         | ELIGIBLE | age=27 score=760 income=54000 purpose=Vehicle  | ALL PASS
+ID 20 | Ritika Saxena        | NOT ELIGIBLE | age=49 score=695 income=92000 purpose=Business | Credit score 695
+ID 21 | Sameer Rao           | ELIGIBLE | age=29 score=680 income=28000 purpose=Personal | ALL PASS
+ID 22 | Diya Choudhary       | ELIGIBLE | age=31 score=740 income=130000 purpose=Home     | ALL PASS
+ID 23 | Kiran Dubey          | ELIGIBLE | age=26 score=775 income=72000 purpose=Vehicle  | ALL PASS
+ID 24 | Manish Bansal        | NOT ELIGIBLE | age=48 score=625 income=49000 purpose=Business | Credit score 625
+ID 25 | Sonal Jain           | ELIGIBLE | age=58 score=810 income=165000 purpose=Personal | ALL PASS
+
+=== EMI TEST CASES ===
+P=500000 rate=13.5% tenure=60mo => EMI=11504.92 interest=190295.20 payable=690295.20
+P=500000 rate=13.5% tenure=36mo => EMI=16967.64 interest=110835.04 payable=610835.04
+P=3500000 rate=8.5% tenure=240mo => EMI=30373.81 interest=3789714.40 payable=7289714.40
+P=3500000 rate=8.5% tenure=120mo => EMI=43394.99 interest=1707398.80 payable=5207398.80
+P=800000 rate=10.5% tenure=84mo => EMI=13488.54 interest=333037.36 payable=1133037.36
+P=800000 rate=10.5% tenure=48mo => EMI=20482.70 interest=183169.60 payable=983169.60
+P=350000 rate=12.0% tenure=24mo => EMI=16475.72 interest=45417.28 payable=395417.28
+P=200000 rate=13.5% tenure=12mo => EMI=17910.41 interest=14924.92 payable=214924.92
+
+=== RISK PROFILES ===
+ID  1 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=Medium
+ID  2 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=High   emp_risk=Low   
+ID  3 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID  4 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Medium emp_risk=Medium
+ID  5 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID  6 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=High   emp_risk=Low   
+ID  7 | tier=High   | credit_risk=Medium dti_risk=Low    lti_risk=Low    emp_risk=High  
+ID  8 | tier=Medium | credit_risk=Medium dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID  9 | tier=Medium | credit_risk=Medium dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 10 | tier=High   | credit_risk=Medium dti_risk=Low    lti_risk=High   emp_risk=Low   
+ID 11 | tier=High   | credit_risk=Low    dti_risk=Low    lti_risk=Medium emp_risk=High  
+ID 12 | tier=Low    | credit_risk=Low    dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 13 | tier=Low    | credit_risk=Low    dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 14 | tier=Medium | credit_risk=Low    dti_risk=Low    lti_risk=Medium emp_risk=Medium
+ID 15 | tier=Low    | credit_risk=Low    dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 16 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=Medium
+ID 17 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=High  
+ID 18 | tier=Medium | credit_risk=Medium dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 19 | tier=Low    | credit_risk=Low    dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 20 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 21 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=High  
+ID 22 | tier=Medium | credit_risk=Medium dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 23 | tier=Low    | credit_risk=Low    dti_risk=Low    lti_risk=Low    emp_risk=Low   
+ID 24 | tier=High   | credit_risk=High   dti_risk=Low    lti_risk=Low    emp_risk=Medium
+ID 25 | tier=Low    | credit_risk=Low    dti_risk=Low    lti_risk=Low    emp_risk=Low   
